@@ -16,11 +16,9 @@ Building the operating system for real-estate finance at arcneo. Everything else
 ## Building
 
 - 🏗️ **[arcneo](https://arcneo.de)** - real-estate financing, rebuilt as software. Co-founder.
-- 🧩 **[arcOS](https://arcos.arcneo.de)** - the operating system for real-estate finance, the product we build at arcneo
 - 📱 **[arcneo Web App](https://app.arcneo.de)** - the investor platform: onboarding, projects, portfolio (Next.js + Supabase)
-- 📖 **[Claude Code Setup Guide](https://despotbitschnau.com/claude-guide/)** - how I run a daily-use agent as a personal assistant (EN/DE)
 
-## Projects
+## Sideprojects
 
 - 🏛️ **[handelsregister-cli](https://github.com/DespotB/handelsregister-cli)** - search the German commercial register and pull every filing, no API key needed
 - 💎 **[smart-contract-gemstones](https://github.com/DespotB/smart-contract-gemstones)** - ERC-721 with Chainlink VRF for randomized mint order
