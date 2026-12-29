@@ -51,4 +51,3 @@ Building the operating system for real-estate finance at arcneo. Everything else
 
 ---
 
-> "Weeks of coding can save you hours of planning."
